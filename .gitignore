@@ -29,4 +29,4 @@ incremental_db/
 simulation/
 *.qws
 
-./DS_Store
+.DS_Store
